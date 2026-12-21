@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل — تمليك للتسويق العقاري</title>
+<meta name="description" content="كلم تمليك للتسويق العقاري على واتساب أو زور المكتب في القاهرة الجديدة.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="tk-wrap">
+<header class="tk-top">
+  <a class="tk-brand" href="index.html"><img src="logo.jpg" alt="شعار تمليك" class="tk-brand-logo"><span class="tk-brand-text"><strong>تمليك</strong><span>TAMLEEK REAL ESTATE</span></span></a>
+  <nav class="tk-nav" aria-label="صفحات الموقع"><a href="index.html">الرئيسية</a><a href="properties.html">العقارات</a><a href="about.html">عن الوكالة</a><a href="contact.html" aria-current="page">تواصل</a></nav>
+  <a class="tk-call" href="tel:+201222225923" dir="ltr">0122 222 5923</a>
+</header>
+
+<section class="tk-page-head" data-reveal>
+  <p class="tk-eyebrow">تواصل</p>
+  <h1>كلمنا في أي وقت</h1>
+  <p>المكتب مفتوح يوميًا من ٩ صباحًا لـ ١٠ مساءً. الواتساب أسرع طريقة، وهنرد عليك في نفس اليوم.</p>
+</section>
+
+<section class="tk-two" data-reveal>
+  <form class="tk-form" id="tk-form">
+    <h2>ابعتلنا بياناتك</h2>
+    <label for="tk-name">الاسم</label>
+    <input id="tk-name" placeholder="اسمك">
+    <label for="tk-phone">رقم الموبايل</label>
+    <input id="tk-phone" dir="ltr" placeholder="01xxxxxxxxx" inputmode="tel">
+    <label for="tk-message">عايز إيه؟</label>
+    <textarea id="tk-message" rows="3" placeholder="مثال: شقة ٣ غرف في التجمع بمقدم ١٠٪"></textarea>
+    <a class="tk-btn tk-btn-solid" id="tk-send" href="https://wa.me/201222225923">ابعت على واتساب</a>
+    <p class="tk-form-note">الزرار بيفتح واتساب برسالة فيها بياناتك، مش بيبعت لوحده.</p>
+  </form>
+  <div class="tk-fact-panel">
+    <h3>بيانات التواصل</h3>
+    <dl>
+      <div><dt>واتساب / موبايل</dt><dd dir="ltr"><a href="tel:+201222225923">0122 222 5923</a></dd></div>
+      <div><dt>العنوان</dt><dd>٥١ شارع ١، قسم أول القاهرة الجديدة، القاهرة</dd></div>
+      <div><dt>المواعيد</dt><dd>يوميًا من ٩ صباحًا حتى ١٠ مساءً</dd></div>
+    </dl>
+    <a class="tk-btn tk-btn-outline" href="https://www.google.com/maps/search/?api=1&amp;query=Tamleek%20Real%20Estate%2051%20Street%201%20First%20New%20Cairo" target="_blank" rel="noreferrer">الاتجاهات على جوجل مابس</a>
+  </div>
+</section>
+
+<footer class="tk-footer">
+  <div class="tk-footer-brand"><img src="logo.jpg" alt="شعار تمليك"><div><strong>تمليك للتسويق العقاري</strong><span>TAMLEEK REAL ESTATE</span></div></div>
+  <p>٥١ شارع ١، قسم أول القاهرة الجديدة، القاهرة — يوميًا من ٩ صباحًا حتى ١٠ مساءً</p>
+  <p class="tk-footer-links"><a href="tel:+201222225923" dir="ltr">0122 222 5923</a><a href="https://wa.me/201222225923">واتساب</a><a href="https://www.facebook.com/898093216943027" target="_blank" rel="noreferrer">فيسبوك</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tamleek%20Real%20Estate%2051%20Street%201%20First%20New%20Cairo" target="_blank" rel="noreferrer">جوجل مابس</a></p>
+</footer>
+</div>
+<script src="app.js"></script>
+<script>
+(function(){
+  var send=document.getElementById('tk-send');
+  function upd(){
+    var n=document.getElementById('tk-name').value.trim();
+    var p=document.getElementById('tk-phone').value.trim();
+    var m=document.getElementById('tk-message').value.trim();
+    var t='مساء الخير، أنا '+(n||'...')+'.\nرقمي: '+(p||'...')+'\n'+(m||'محتاج أستفسر عن وحدة.');
+    send.href='https://wa.me/201222225923?text='+encodeURIComponent(t);
+  }
+  ['tk-name','tk-phone','tk-message'].forEach(function(id){document.getElementById(id).addEventListener('input',upd);});
+})();
+</script>
+</body>
+</html>
