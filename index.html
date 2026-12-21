@@ -5,109 +5,141 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تمليك للتسويق العقاري — التجمع الخامس</title>
 <meta name="description" content="تمليك للتسويق العقاري: سكني وإداري وتجاري في التجمع الخامس. مشروعات بأسعارها وأنظمة سدادها ونسبة تنفيذها.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="tk-wrap">
-<header class="tk-top">
-  <a class="tk-brand" href="index.html">
-    <img src="logo.jpg" alt="شعار تمليك" class="tk-brand-logo">
-    <span class="tk-brand-text"><strong>تمليك</strong><span>TAMLEEK REAL ESTATE</span></span>
-  </a>
-  <nav class="tk-nav" aria-label="صفحات الموقع">
-    <a href="index.html" aria-current="page">الرئيسية</a>
-    <a href="properties.html">العقارات</a>
-    <a href="about.html">عن الوكالة</a>
-    <a href="contact.html">تواصل</a>
-  </nav>
-  <a class="tk-call" href="tel:+201222225923" dir="ltr">0122 222 5923</a>
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="index.html"><img src="logo.jpg" alt="شعار تمليك"><span><b>تمليك</b><span>TAMLEEK REAL ESTATE</span></span></a>
+    <nav class="nav"><a href="index.html" aria-current="page">الرئيسية</a><a href="properties.html">العقارات</a><a href="about.html">عن الوكالة</a><a href="contact.html">تواصل</a></nav>
+    <a class="hdr-cta" href="tel:+201222225923" dir="ltr">0122 222 5923</a>
+  </div>
 </header>
 
-<section class="tk-hero">
-  <img src="unurai_band.jpg" alt="واجهة أحد مشروعات تمليك في القاهرة الجديدة" class="tk-hero-img">
-  <div class="tk-hero-shade"></div>
-  <div class="tk-hero-inner">
-    <p class="tk-eyebrow">التجمع الخامس — القاهرة الجديدة</p>
-    <h1>بتدور على وحدة؟ إحنا بنوصلك للمشروع الصح، بالورقة والقلم.</h1>
-    <p class="tk-hero-sub">تمليك للتسويق العقاري: سكني وإداري وتجاري، بيع وشراء وإيجار. بنعرض عليك المشروع، نسبة تنفيذه، ونظام السداد قبل أي قرار.</p>
-    <div class="tk-hero-actions">
-      <a class="tk-btn tk-btn-solid" href="https://wa.me/201222225923">كلّمنا على واتساب</a>
-      <a class="tk-btn tk-btn-ghost" href="properties.html">شوف العقارات</a>
+<section class="hero">
+  <img src="sahel_beach.jpg" alt="شاطئ مشروع تمليك في الساحل الشمالي">
+  <div class="wrap hero-in">
+    <p class="eyebrow">القاهرة الجديدة — الساحل الشمالي</p>
+    <h1>الوحدة الصح تبدأ من سؤال صح.</h1>
+    <p>بنعرض عليك المشروع، نسبة تنفيذه، ونظام السداد قبل أي قرار — سكني وإداري وتجاري، بيع وشراء وإيجار.</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="https://wa.me/201222225923">كلّمنا على واتساب</a>
+      <a class="btn btn-ghost" href="properties.html">شوف المشروعات</a>
     </div>
   </div>
 </section>
 
-<section class="tk-stats" aria-label="أرقام سريعة">
-  <div class="tk-stat" data-reveal><strong>4.9</strong><span>تقييم جوجل من 5</span></div>
-  <div class="tk-stat" data-reveal><strong>13</strong><span>مراجعة على جوجل</span></div>
-  <div class="tk-stat" data-reveal><strong>٩ ص — ١٠ م</strong><span>مواعيد العمل يوميًا</span></div>
-  <div class="tk-stat" data-reveal><strong>3</strong><span>مشروعات معروضة الآن</span></div>
-</section>
-
-<section class="tk-section">
-  <div class="tk-section-head" data-reveal>
-    <p class="tk-eyebrow">معروض الآن</p>
-    <h2>مشروعات بنشتغل عليها</h2>
-    <p>الأسعار وأنظمة السداد زي ما أعلنتها تمليك على صفحتها، وآخر تحديث لكل إعلان مكتوب معاه.</p>
+<div class="wrap req">
+  <div class="req-card">
+    <div class="req-f"><label for="req-type">نوع الوحدة</label>
+      <select id="req-type"><option value="">اختار</option><option>شقة سكنية</option><option>وحدة إدارية</option><option>محل تجاري</option><option>شاليه</option></select></div>
+    <div class="req-f"><label for="req-area">المنطقة</label>
+      <select id="req-area"><option value="">اختار</option><option>التجمع الخامس</option><option>القاهرة الجديدة</option><option>شرق القاهرة</option><option>الساحل الشمالي</option></select></div>
+    <div class="req-f"><label for="req-budget">الميزانية</label>
+      <select id="req-budget"><option value="">اختار</option><option>حتى 5 مليون</option><option>5 – 8 مليون</option><option>8 – 12 مليون</option><option>أكثر من 12 مليون</option></select></div>
+    <a class="req-btn" id="req-go" href="https://wa.me/201222225923">اعرف المتاح</a>
   </div>
-  <div class="tk-grid">
-    <article class="tk-card" data-reveal>
-      <div class="tk-card-media"><img src="unurai_band.jpg" alt="مبنى مشروع U-NURAI في التجمع الخامس" loading="lazy"><span class="tk-card-price">من 6.7 مليون جنيه</span></div>
-      <div class="tk-card-body">
-        <p class="tk-card-area">الجولدن سكوير — التجمع الخامس</p>
-        <h3>U-NURAI Compound</h3>
-        <ul class="tk-specs"><li>شقق من غرفة إلى ٣ غرف</li><li>مقدم ١٠٪</li><li>تقسيط حتى ٧ سنوات</li><li>استلام خلال سنة</li></ul>
-        <p class="tk-card-note">مساحات خضراء ولاندسكيب، نادٍ رياضي مفتوح، ومنطقة شواء داخل الكومباوند.</p>
-        <a class="tk-card-link" href="https://wa.me/201222225923">استفسر عن U-NURAI</a>
-      </div>
-    </article>
-    <article class="tk-card" data-reveal>
-      <div class="tk-card-media"><img src="yellow_site.jpg" alt="موقع مشروع Yellow Residence أثناء التنفيذ" loading="lazy"><span class="tk-card-price">1,348,262 جنيه</span></div>
-      <div class="tk-card-body">
-        <p class="tk-card-area">طريق السويس مباشرة، أمام الرحاب</p>
-        <h3>Yellow Residence</h3>
-        <ul class="tk-specs"><li>١٨٤ م²</li><li>٣ غرف نوم</li><li>ريسبشن واسع</li><li>مقدم ١٠٪</li></ul>
-        <p class="tk-card-note">المشروع تجاوز ٦٠٪ تنفيذ، وتقدر تنزل تشوفه على الطبيعة قبل الحجز.</p>
-        <a class="tk-card-link" href="https://wa.me/201222225923">استفسر عن Yellow Residence</a>
-      </div>
-    </article>
-    <article class="tk-card" data-reveal>
-      <div class="tk-card-media"><img src="sahel_beach.jpg" alt="شاطئ في الساحل الشمالي" loading="lazy"><span class="tk-card-price">السعر عند الاستفسار</span></div>
-      <div class="tk-card-body">
-        <p class="tk-card-area">صف أول على البحر — الساحل الشمالي</p>
-        <h3>شاليهات الساحل الشمالي</h3>
-        <ul class="tk-specs"><li>ستوديو وغرفة وغرفتين</li><li>استلام فوري</li><li>تشطيب كامل وفرش</li><li>٣٠٠ وحدة فقط</li></ul>
-        <p class="tk-card-note">كل الوحدات بفيو بحر مباشر، مع تكييفات وأجهزة كهربائية كاملة.</p>
-        <a class="tk-card-link" href="https://wa.me/201222225923">استفسر عن الشاليهات</a>
-      </div>
-    </article>
-  </div>
-  <div class="tk-center" data-reveal><a class="tk-btn tk-btn-outline" href="properties.html">كل تفاصيل العقارات</a></div>
-</section>
-
-<section class="tk-section tk-why">
-  <div class="tk-section-head" data-reveal><p class="tk-eyebrow">ليه تمليك</p><h2>شغل مكتب عقاري بيعرف السوق</h2></div>
-  <div class="tk-grid-3">
-    <div class="tk-why-item" data-reveal><h3>سكني وإداري وتجاري</h3><p>نتعامل في البيع والشراء والإيجار للوحدات السكنية والإدارية والتجارية، مش نوع واحد بس.</p></div>
-    <div class="tk-why-item" data-reveal><h3>مشروعات تحت التنفيذ</h3><p>بنعرض مشروعات مطوّرين في التجمع الخامس وشرق القاهرة، وبنوضّح نسبة التنفيذ وأنظمة السداد قبل الحجز.</p></div>
-    <div class="tk-why-item" data-reveal><h3>من أول معاينة لحد العقد</h3><p>معاينة على الطبيعة، مقارنة أنظمة السداد، ومتابعة الإجراءات لحد التسليم.</p></div>
-  </div>
-</section>
-
-<section class="tk-cta" data-reveal>
-  <div><h2>محتاج تعرف أنسب وحدة لميزانيتك؟</h2><p>ابعتلنا على واتساب أو كلّمنا، ونجهزلك مقارنة بين مشروعين أو تلاتة بأرقامهم.</p></div>
-  <a class="tk-btn tk-btn-solid" href="https://wa.me/201222225923">ابدأ على واتساب</a>
-</section>
-
-<footer class="tk-footer">
-  <div class="tk-footer-brand"><img src="logo.jpg" alt="شعار تمليك"><div><strong>تمليك للتسويق العقاري</strong><span>TAMLEEK REAL ESTATE</span></div></div>
-  <p>٥١ شارع ١، قسم أول القاهرة الجديدة، القاهرة — يوميًا من ٩ صباحًا حتى ١٠ مساءً</p>
-  <p class="tk-footer-links"><a href="tel:+201222225923" dir="ltr">0122 222 5923</a><a href="https://wa.me/201222225923">واتساب</a><a href="https://www.facebook.com/898093216943027" target="_blank" rel="noreferrer">فيسبوك</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tamleek%20Real%20Estate%2051%20Street%201%20First%20New%20Cairo" target="_blank" rel="noreferrer">جوجل مابس</a></p>
-</footer>
 </div>
+
+<section class="band">
+  <div class="wrap band-in">
+    <div class="band-cell"><b>4.9</b><span>تقييم جوجل من 5</span></div>
+    <div class="band-cell"><b>13</b><span>مراجعة على جوجل</span></div>
+    <div class="band-cell"><b>3</b><span>مشروعات معروضة الآن</span></div>
+    <div class="band-cell"><b>٩ – ١٠</b><span>مواعيد العمل يوميًا</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-top">
+      <div class="sec-head rv"><p class="eyebrow">معروض الآن</p><h2>مشروعات بنشتغل عليها</h2><p>الأسعار وأنظمة السداد زي ما أعلنتها تمليك على صفحتها، وآخر تحديث لكل إعلان مكتوب معاه.</p></div>
+      <a class="link-arrow rv" href="properties.html">كل العقارات ←</a>
+    </div>
+
+    <article class="proj rv">
+      <div class="proj-img"><img src="unurai_band.jpg" alt="مبنى مشروع U-NURAI في التجمع الخامس" loading="lazy"><span class="proj-num">01</span></div>
+      <div class="proj-body">
+        <h3>U-NURAI Compound</h3>
+        <p class="proj-loc">الجولدن سكوير — التجمع الخامس</p>
+        <ul class="specs"><li>شقق من غرفة إلى ٣ غرف</li><li>مقدم ١٠٪</li><li>تقسيط حتى ٧ سنوات</li><li>استلام خلال سنة</li></ul>
+        <p class="proj-note">مساحات خضراء ولاندسكيب، نادٍ رياضي مفتوح، ومنطقة شواء داخل الكومباوند.</p>
+        <div class="proj-foot"><div class="price">من 6.7 مليون جنيه<small>أُعلن في ٢٧ أكتوبر ٢٠٢٦</small></div><a class="link-arrow" href="https://wa.me/201222225923">اطلب التفاصيل ←</a></div>
+      </div>
+    </article>
+
+    <article class="proj rv">
+      <div class="proj-img"><img src="yellow_site.jpg" alt="موقع مشروع Yellow Residence أثناء التنفيذ" loading="lazy"><span class="proj-num">02</span></div>
+      <div class="proj-body">
+        <h3>Yellow Residence</h3>
+        <p class="proj-loc">طريق السويس مباشرة، أمام الرحاب</p>
+        <ul class="specs"><li>١٨٤ م²</li><li>٣ غرف نوم</li><li>ريسبشن واسع</li><li>مقدم ١٠٪</li></ul>
+        <p class="proj-note">المشروع تجاوز ٦٠٪ تنفيذ، وتقدر تنزل تشوفه على الطبيعة قبل الحجز. دقائق من مطار القاهرة ومدينتي.</p>
+        <div class="proj-foot"><div class="price">1,348,262 جنيه<small>أُعلن في ٩ أغسطس ٢٠٢٦</small></div><a class="link-arrow" href="https://wa.me/201222225923">اطلب التفاصيل ←</a></div>
+      </div>
+    </article>
+
+    <article class="proj rv">
+      <div class="proj-img"><img src="sahel_beach.jpg" alt="شاطئ في الساحل الشمالي" loading="lazy"><span class="proj-num">03</span></div>
+      <div class="proj-body">
+        <h3>شاليهات الساحل الشمالي</h3>
+        <p class="proj-loc">صف أول على البحر — الساحل الشمالي</p>
+        <ul class="specs"><li>ستوديو وغرفة وغرفتين</li><li>استلام فوري</li><li>تشطيب كامل وفرش</li><li>٣٠٠ وحدة فقط</li></ul>
+        <p class="proj-note">كل الوحدات بفيو بحر مباشر، مع تكييفات وأجهزة كهربائية كاملة. الحجز عبر EOI لفترة محدودة.</p>
+        <div class="proj-foot"><div class="price">السعر عند الاستفسار<small>أُعلن في ٢٥ أبريل ٢٠٢٦</small></div><a class="link-arrow" href="https://wa.me/201222225923">اطلب التفاصيل ←</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <p class="eyebrow">عن الوكالة</p>
+      <h2>مكتب تسويق عقاري في القاهرة الجديدة، شغله توصيل العميل للوحدة المناسبة.</h2>
+      <p>تمليك بتقدّم استشارة عقارية للبيع والشراء والإيجار، وبتعرض مشروعات مطوّرين في التجمع الخامس وشرق القاهرة — سكني وإداري وتجاري.</p>
+      <p>اللي بيميّز الشغل معانا إن الأرقام بتتقال كاملة: سعر الوحدة، المقدم، مدة التقسيط، ونسبة التنفيذ.</p>
+    </div>
+    <div class="rv">
+      <div class="quote">«لو المشروع لسه تحت الإنشاء، بنقولك تقدر تشوفه على الطبيعة ولا لأ — قبل ما تحجز.»</div>
+      <div style="margin-top:32px"><a class="btn btn-dark" href="about.html">اعرف أكتر عن المكتب</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="eyebrow">طريقة الشغل</p><h2>من أول مكالمة لحد الاستلام</h2></div>
+    <div class="steps rv" style="margin-top:40px">
+      <div class="step"><b>01</b><h4>تحديد الميزانية</h4><p>نتفق على السعر والمقدم والقسط الشهري اللي يريحك.</p></div>
+      <div class="step"><b>02</b><h4>ترشيح مشروعات</h4><p>٢–٣ مشروعات مطابقة، بأسعارها وأنظمة سدادها ونسبة تنفيذها.</p></div>
+      <div class="step"><b>03</b><h4>معاينة على الطبيعة</h4><p>ننزل نشوف الوحدة أو الموقع، مش صور بس.</p></div>
+      <div class="step"><b>04</b><h4>الحجز والإجراءات</h4><p>متابعة التعاقد والتسليم مع المطوّر.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-in">
+    <div class="rv"><h2>محتاج تعرف أنسب وحدة لميزانيتك؟</h2><p>ابعتلنا على واتساب أو كلّمنا، ونجهزلك مقارنة بين مشروعين أو تلاتة بأرقامهم.</p></div>
+    <div class="rv"><a class="btn btn-primary" href="https://wa.me/201222225923">ابدأ على واتساب</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-brand"><img src="logo.jpg" alt="شعار تمليك"><span><b>تمليك للتسويق العقاري</b><span>TAMLEEK REAL ESTATE</span></span></div>
+        <p>٥١ شارع ١، قسم أول القاهرة الجديدة، القاهرة</p>
+        <p>يوميًا من ٩ صباحًا حتى ١٠ مساءً</p>
+      </div>
+      <div><h5>الصفحات</h5><a href="index.html">الرئيسية</a><a href="properties.html">العقارات</a><a href="about.html">عن الوكالة</a><a href="contact.html">تواصل</a></div>
+      <div><h5>تواصل</h5><a href="tel:+201222225923" dir="ltr">0122 222 5923</a><a href="https://wa.me/201222225923">واتساب</a><a href="https://www.facebook.com/898093216943027" target="_blank" rel="noreferrer">فيسبوك</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Tamleek%20Real%20Estate%2051%20Street%201%20First%20New%20Cairo" target="_blank" rel="noreferrer">جوجل مابس</a></div>
+    </div>
+    <div class="f-bottom"><span>© ٢٠٢٦ تمليك للتسويق العقاري</span><span>الأسعار والمواصفات منقولة من إعلانات المكتب المنشورة.</span></div>
+  </div>
+</footer>
 <script src="app.js"></script>
 </body>
 </html>
